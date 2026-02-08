@@ -1,0 +1,113 @@
+Arrays & Strings
+
+Reverse an array in-place without using extra space.
+
+Find the second largest element in an array.
+
+Remove duplicate elements from a sorted array.
+
+Rotate an array by K positions to the right.
+
+Find the missing number in an array containing numbers from 1 to N.
+
+Check if two strings are anagrams.
+
+Find the first non-repeating character in a string.
+
+Find all pairs whose sum equals a given target.
+
+Move all zeroes to the end of the array while maintaining order.
+
+Find the longest common prefix among a list of strings.
+
+Linked List
+
+Reverse a singly linked list.
+
+Detect a cycle in a linked list.
+
+Find the middle element of a linked list.
+
+Remove the Nth node from the end of a linked list.
+
+Merge two sorted linked lists into one sorted list.
+
+Stack & Queue
+
+Check if an expression has balanced parentheses.
+
+Implement a stack using a queue.
+
+Implement a queue using two stacks.
+
+Find the next greater element for each element in an array.
+
+Evaluate a postfix expression.
+
+Hashing
+
+Find the first repeating element in an array.
+
+Find the frequency of each character in a string.
+
+Check if an array contains duplicate elements.
+
+Find the intersection of two arrays.
+
+Find the element that appears more than N/2 times.
+
+TreeNode & Recursion
+
+Perform inorder traversal of a binary tree.
+
+Find the height of a binary tree.
+
+Check if a binary tree is height-balanced.
+
+Find the lowest common ancestor (LCA) of two nodes.
+
+Print all leaf nodes of a binary tree.
+
+🔥 Java Stream API Programming Questions (31–50)
+
+Find all even numbers from a list using streams.
+
+Remove duplicate elements from a list using streams.
+
+Find the maximum and minimum number from a list using streams.
+
+Count the frequency of each element in a list.
+
+Sort a list of integers in ascending and descending order using streams.
+
+Find the second highest number in a list using streams.
+
+Convert a list of strings to uppercase using streams.
+
+Find the first non-repeating element in a list.
+
+Group a list of strings by their length.
+
+Join a list of strings into a single comma-separated string.
+
+Advanced Stream & Real-World Problems
+
+Given a list of employees, find the employee with the highest salary.
+
+Group employees by department.
+
+Find the average salary per department.
+
+Find all numbers that start with digit 1.
+
+Partition numbers into even and odd using streams.
+
+Find the longest string in a list.
+
+Sort a list of objects by multiple fields.
+
+Find duplicate elements in a list using streams.
+
+Convert a list into a Map using streams.
+
+Find the sum of all numbers using reduce().
